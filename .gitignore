@@ -1,3 +1,4 @@
+
 # ignore all files starting with .
 .*
 
@@ -40,6 +41,7 @@ Thumbs.db
 *.log
 *.sql
 *.sqlite
+*.db
 
 # ignore compiled files
 *.com
@@ -78,5 +80,7 @@ dist/*
 .venv
 database.database
 database.db
+dev.db
 diagram.png
 __pycache__/
+.dev-runtime/
